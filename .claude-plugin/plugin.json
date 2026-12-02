@@ -1,8 +1,8 @@
 {
   "name": "doppel",
   "displayName": "Doppel",
-  "version": "0.2.1",
-  "description": "Connect Claude to Doppel. Search and triage brand-protection alerts with their evidence and related alerts, move alerts between queues, update alert brands, add comments, submit takedowns, manage tags and protected assets, and look up Doppel product documentation, all scoped to your organization.",
+  "version": "0.2.2",
+  "description": "Connect Claude to Doppel. Search and triage brand-protection alerts with their evidence and related alerts, move alerts between queues, update alert brands, add comments, submit and inspect takedowns, manage tags and protected assets, and look up Doppel product documentation, all scoped to your organization.",
   "author": {
     "name": "Doppel",
     "url": "https://www.doppel.com"
