@@ -46,7 +46,7 @@ The tools are served by `mcp.doppel.com`, not by this repository. This table des
 | `get_drp_takedown_request` | Read | Returns detail and activity history for one takedown request |
 | `get_drp_alert_evidence` | Read | Lists the supporting files and screenshots for one alert, with short-lived links |
 | `list_related_drp_alerts` | Read | Lists alerts that share threat infrastructure with one alert |
-| `get_drp_alert_metrics` | Read | Returns one alert count or median response time for a date range |
+| `get_drp_alert_metrics` | Read | Returns one count of alerts created, verified, or resolved, or one median triage or resolution time, for a date range |
 | `search_drp_tags` | Read | Gets one tag or lists the tags available to the organization |
 | `list_drp_brands` | Read | Lists the organization's brands |
 | `list_drp_assets` | Read | Lists owned (protected) or associated assets |
