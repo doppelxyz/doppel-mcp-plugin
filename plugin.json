@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "doppel",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Connect your AI agent to Doppel. Search and triage brand-protection alerts with their evidence and related alerts, move alerts between queues, update alert brands, add comments, submit and inspect takedowns, manage tags and protected assets, and look up Doppel product documentation, all scoped to your organization.",
   "author": {
     "name": "Doppel",
