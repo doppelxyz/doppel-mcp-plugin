@@ -48,7 +48,7 @@ The tools are served by `mcp.doppel.com`, not by this repository. This table des
 | `list_related_drp_alerts` | Read | Lists alerts that share threat infrastructure with one alert |
 | `search_drp_tags` | Read | Gets one tag or lists the tags available to the organization |
 | `list_drp_brands` | Read | Lists the organization's brands |
-| `list_drp_assets` | Read | Lists owned (protected) or associated assets |
+| `list_drp_assets` | Read | Lists or searches owned (protected) and associated assets |
 | `get_drp_asset` | Read | Returns one asset |
 | `search_external_product_docs` | Read | Searches customer-facing Doppel documentation |
 | `create_drp_alert` | Write | Creates an alert for a URL, phone number, or email address, or returns the existing one |
@@ -77,7 +77,7 @@ The tools are served by `mcp.doppel.com`, not by this repository. This table des
 - **Comments.** A comment on an alert that customers cannot see yet moves that alert into Doppel Review.
 - **Alert brands.** `set_drp_alert_brand` needs an exact brand UUID from the user or `list_drp_brands`. It changes no other alert field.
 - **Tags.** Organization tags can be created and updated; global tags cannot be changed. A tag name is 1 to 15 characters with no comma, and a description is required. No tool deletes a tag, or adds a tag to or removes a tag from an existing alert.
-- **Assets.** Owned assets, which Doppel Vision calls protected assets, add detection coverage. Associated assets suppress matching alerts without adding coverage. Creating either type needs a brand and archives the matching open alerts. An asset archived with `delete_drp_asset` leaves the active lists and can still be read with `get_drp_asset`.
+- **Assets.** `list_drp_assets` requires one asset type per call and can search part of an asset value without case sensitivity. Call it once for owned assets and once for associated assets when you need both categories. Owned assets, which Doppel Vision calls protected assets, add detection coverage. Associated assets suppress matching alerts without adding coverage. Creating either type needs a brand and archives the matching open alerts. An asset archived with `delete_drp_asset` leaves the active lists and can still be read with `get_drp_asset`.
 - **Documentation search.** `search_external_product_docs` returns up to five ranked excerpts from customer-facing documentation for the products available to your organization, not a complete specification.
 
 ## Install
