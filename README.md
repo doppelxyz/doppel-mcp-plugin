@@ -1,7 +1,5 @@
 # Doppel plugin for AI agents
 
-![Doppel](assets/logo.png)
-
 Connect Cursor, Claude, and other MCP-capable agents to [Doppel](https://www.doppel.com), the digital risk protection platform. Once connected, you can ask your agent to search and triage brand-protection alerts, review their evidence, move alerts between queues, add comments, request takedowns, manage tags and protected assets, and look up Doppel product documentation, all scoped to the organization you sign in to.
 
 This repository holds the plugin manifests and the MCP server reference. Installing the plugin connects your client to the Doppel MCP server and adds nothing else: the tools, and the instructions that tell the agent how to use them, come from the server. The Doppel MCP server itself is hosted by Doppel at `https://mcp.doppel.com/mcp`; this repository does not contain its source.
@@ -116,7 +114,7 @@ These rules are instructions to the model, not an enforced approval step. Client
 | --- | --- |
 | `plugin.json`, `mcp.json` | Cursor and other [Agent Plugins](https://agent-plugins.org) clients |
 | `.claude-plugin/plugin.json`, `.mcp.json` | Claude (claude.ai, Cowork, Claude Code) |
-| `assets/logo.png` | Directory listings |
+| `.claude-plugin/` icon, `assets/` logo | Directory listings |
 
 ## Security
 
