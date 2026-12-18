@@ -11,7 +11,7 @@ and GitHub Actions is disabled, so a release is a signed tag plus a GitHub Relea
 - Tags matching `v*` cannot be deleted, moved, or created unsigned (ruleset
   "Protect release tags"). A published version is permanent; fix forward with a new
   version.
-- The `version` field in `plugin.json` and `.claude-plugin/plugin.json` must equal the
+- The `version` field in `plugin.json` and `claude/.claude-plugin/plugin.json` must equal the
   tag being cut.
 - Every pull request carries the release checklist from
   `.github/PULL_REQUEST_TEMPLATE.md`; whoever merges cuts the tag.

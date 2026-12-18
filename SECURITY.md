@@ -10,7 +10,7 @@ You can also use GitHub's private vulnerability reporting from the **Security** 
 
 ## Scope
 
-This repository contains only plugin manifests, an MCP server reference, documentation, and a logo. It runs no code of its own and holds no credentials.
+This repository contains only plugin manifests, an MCP server reference, documentation, and an icon. It runs no code of its own and holds no credentials.
 
 - Issues in these files (for example a manifest pointing at the wrong host, or setup guidance that is unsafe to follow) are in scope here.
 - Issues in the hosted Doppel MCP server at `mcp.doppel.com`, the Doppel API, or Doppel Vision should be reported to the same address; they are handled by the Doppel security team, not through this repository.
@@ -24,4 +24,4 @@ Only the latest release on the default branch is supported. Earlier versions rec
 
 - Never commit credentials, API keys, tokens, or reviewer test-account details. Secret scanning with push protection is enabled on this repository.
 - Every change to the default branch goes through a pull request reviewed by a code owner.
-- The MCP endpoint in `mcp.json` and `.mcp.json` must stay `https://mcp.doppel.com/mcp`. Changing it is a security-relevant change and needs explicit review.
+- The MCP endpoint in `mcp.json` and `claude/.mcp.json` must stay `https://mcp.doppel.com/mcp`. Changing it is a security-relevant change and needs explicit review.

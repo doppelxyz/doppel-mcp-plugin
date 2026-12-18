@@ -94,7 +94,7 @@ After you sign in, ask the agent to run `me` to confirm which organization and u
 
 ### Versions
 
-Each release is a signed git tag (for example `v0.1.0`) with a matching [GitHub Release](https://github.com/doppelxyz/doppel-mcp-plugin/releases); at each tag, the `version` field in `plugin.json` and `.claude-plugin/plugin.json` equals that tag. Between releases, `main` can carry a version that has not been tagged yet, so pin to a tag rather than to `main`. Clients that accept a git ref (for example a Claude Code marketplace entry) can pin to a tag. A tag pins this repository's manifests and documentation only; the tools themselves are served by `mcp.doppel.com` and evolve with the Doppel platform, independent of the plugin version.
+Each release is a signed git tag (for example `v0.1.0`) with a matching [GitHub Release](https://github.com/doppelxyz/doppel-mcp-plugin/releases); at each tag, the `version` field in `plugin.json` and `claude/.claude-plugin/plugin.json` equals that tag. Between releases, `main` can carry a version that has not been tagged yet, so pin to a tag rather than to `main`. Clients that accept a git ref (for example a Claude Code marketplace entry) can pin to a tag. A tag pins this repository's manifests and documentation only; the tools themselves are served by `mcp.doppel.com` and evolve with the Doppel platform, independent of the plugin version.
 
 ## Data handling
 
@@ -113,8 +113,8 @@ These rules are instructions to the model, not an enforced approval step. Client
 | Path | Read by |
 | --- | --- |
 | `plugin.json`, `mcp.json` | Cursor and other [Agent Plugins](https://agent-plugins.org) clients |
-| `.claude-plugin/plugin.json`, `.mcp.json` | Claude (claude.ai, Cowork, Claude Code) |
-| `.claude-plugin/` icon | Directory listings |
+| `claude/` (`.claude-plugin/plugin.json`, `.mcp.json`, its own README) | Claude (claude.ai, Cowork, Claude Code); submitted to the Claude directory with plugin path `claude` |
+| `claude/.claude-plugin/` icon | Claude directory listing |
 
 ## Security
 
