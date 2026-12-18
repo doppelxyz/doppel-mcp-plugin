@@ -114,7 +114,7 @@ These rules are instructions to the model, not an enforced approval step. Client
 | --- | --- |
 | `plugin.json`, `mcp.json` | Cursor and other [Agent Plugins](https://agent-plugins.org) clients |
 | `.claude-plugin/plugin.json`, `.mcp.json` | Claude (claude.ai, Cowork, Claude Code) |
-| `.claude-plugin/` icon, `assets/` logo | Directory listings |
+| `.claude-plugin/` icon | Directory listings |
 
 ## Security
 
