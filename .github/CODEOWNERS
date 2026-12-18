@@ -8,8 +8,7 @@
 # configuration are security-relevant. They are listed by path so that their owners
 # stay explicit if the default above changes.
 /mcp.json               @doppelxyz/core-fde @doppelxyz/core @doppelxyz/security
-/.mcp.json              @doppelxyz/core-fde @doppelxyz/core @doppelxyz/security
 /plugin.json            @doppelxyz/core-fde @doppelxyz/core @doppelxyz/security
-/.claude-plugin/        @doppelxyz/core-fde @doppelxyz/core @doppelxyz/security
+/claude/                @doppelxyz/core-fde @doppelxyz/core @doppelxyz/security
 /SECURITY.md            @doppelxyz/core-fde @doppelxyz/core @doppelxyz/security
 /.github/               @doppelxyz/core-fde @doppelxyz/core @doppelxyz/security
