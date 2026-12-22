@@ -90,7 +90,7 @@ Doppel MCP is currently in beta, and access is given per organization. You need 
 
 **Other MCP clients** — only MCP clients that Doppel supports can sign in. The server has no dynamic client registration, so a client cannot register itself, and adding `https://mcp.doppel.com/mcp` to a client that Doppel does not support fails at sign-in. Setup instructions for the supported clients are in Doppel Vision under [Settings → Developers](https://vision.doppel.com/settings/developers).
 
-After you sign in, ask the agent to run `me` to confirm which organization and user the session is connected as. A sign-in is time-limited. Expect to sign in again roughly once a day, or sooner when the connection has sat idle for several hours; Doppel can change these limits. If a connection that used to work starts returning authorization errors, disconnect the Doppel server in your client and sign in again.
+After you sign in, ask the agent to run `me` to confirm which organization and user the session is connected as. A sign-in is time-limited. Expect to sign in again about once a week, or sooner when the connection has sat idle for a few days; Doppel can change these limits. If a connection that used to work starts returning authorization errors, disconnect the Doppel server in your client and sign in again.
 
 ### Versions
 
